@@ -1,2 +1,3 @@
-# flex-security-scanner-nuxg
-Automated issue comment bot repository
+# Flex Security Scanner Nuxg
+
+Automated issue comment bot repository.
